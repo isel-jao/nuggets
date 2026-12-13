@@ -1,3 +1,11 @@
+// The Composite pattern lets you build part-whole trees and treat one object and a group of objects the same way.
+
+// When to use it
+// ✅ The data is naturally a tree of arbitrary depth.
+// ✅ Clients should handle single items and groups the same way.
+// ❌ The structure is flat or has a fixed depth.
+// ❌ Leaves and groups need very different APIs, so forcing a shared interface would be awkward.
+
 type Product = { type: "product"; name: string; price: number };
 type Bundle = {
   type: "bundle";
